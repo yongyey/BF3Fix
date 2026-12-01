@@ -1,0 +1,13 @@
+# 运行时自动生成的本机数据
+config.json
+state.json
+state.lock
+state.*.tmp
+
+# 日志
+*.log
+*.log.old
+
+# 临时与备份文件
+*.tmp
+*.old
